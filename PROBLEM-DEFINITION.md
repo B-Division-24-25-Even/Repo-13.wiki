@@ -1,4 +1,4 @@
-NEED STATEMENT WITH ONLY OBJECTIVES
+1. Need Statement with only objectives
 "Design a portable, cost-effective, durable, and user-friendly pattern printing bot that operates on battery power. 
 
 2. Need Statement with Objectives and Constraints:
